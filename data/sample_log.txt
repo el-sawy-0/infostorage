@@ -1,0 +1,9 @@
+timestamp	level	component	message	bytes
+2026-12-20T10:00:01Z	INFO	VirtualDiskArray	Initialized 4 virtual disks	4096
+2026-12-20T10:00:02Z	INFO	RAID0	Striped block 0 to disk_0.bin	65536
+2026-12-20T10:00:03Z	INFO	RAID1	Mirrored block 1 to pair (0,1)	65536
+2026-12-20T10:00:04Z	INFO	RAID5	Computed XOR parity for stripe 0	65536
+2026-12-20T10:00:05Z	INFO	RAID6	Computed P+Q dual parity for stripe 0	65536
+2026-12-20T10:00:06Z	WARN	FaultSim	Simulated failure of disk_1.bin	0
+2026-12-20T10:00:07Z	INFO	Rebuild	Reconstructed disk_1.bin and verified SHA-256	65536
+2026-12-20T10:00:08Z	INFO	Export	Exported RAID_Report.csv, Summary.txt, config.json, PNGs	1024

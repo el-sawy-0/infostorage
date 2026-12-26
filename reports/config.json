@@ -1,0 +1,13 @@
+{
+  "num_disks": 4,
+  "disk_size_gb": 200,
+  "rpm": 15000,
+  "seek_ms": 5,
+  "transfer_rate_MBps": 40,
+  "raid_level": "RAID 5",
+  "total_iops": 1200,
+  "read_ratio": 0.67,
+  "write_ratio": 0.33,
+  "strip_size_kb": 64,
+  "io_size_bytes": 4096
+}

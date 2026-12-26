@@ -1,0 +1,21 @@
+RAID Storage Benchmark Simulator — Summary Report
+====================================================
+Total Recorded Runs: 1
+Configuration: 4 disks x 200.0 GB, 15000.0 RPM, Seek=5.0 ms, Transfer=40.0 MB/s
+
+Overall Metric Statistics:
+  - TotalTime_s: mean=0.0100, std=0.0000, median=0.0100, min=0.0100, max=0.0100
+  - ReadTime_s: mean=0.0040, std=0.0000, median=0.0040, min=0.0040, max=0.0040
+  - WriteTime_s: mean=0.0060, std=0.0000, median=0.0060, min=0.0060, max=0.0060
+  - IOPS_effective: mean=1200.0000, std=0.0000, median=1200.0000, min=1200.0000, max=1200.0000
+  - Avg Throughput (MB/s): mean=50.0000, std=0.0000, median=50.0000, min=50.0000, max=50.0000
+  - Total Access Time: mean=0.0100, std=0.0000, median=0.0100, min=0.0100, max=0.0100
+
+Per-RAID Breakdown:
+  [RAID 5]
+    TotalTime_s: mean=0.0100, std=0.0000, median=0.0100
+    ReadTime_s: mean=0.0040, std=0.0000, median=0.0040
+    WriteTime_s: mean=0.0060, std=0.0000, median=0.0060
+    IOPS_effective: mean=1200.0000, std=0.0000, median=1200.0000
+    Avg Throughput (MB/s): mean=50.0000, std=0.0000, median=50.0000
+    Total Access Time: mean=0.0100, std=0.0000, median=0.0100

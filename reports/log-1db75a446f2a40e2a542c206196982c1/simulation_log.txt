@@ -1,0 +1,23 @@
+[Calculation] RAID 5 · 6 disks · 7.0977 ms · 140.89 IOPS/disk · 5970.00 IOPS load · 1000 GB usable
+[Calculation] RAID 5 · 6 disks · 7.0977 ms · 140.89 IOPS/disk · 5970.00 IOPS load · 1000 GB usable
+[Calculation] RAID 5 · 6 disks · 7.0977 ms · 140.89 IOPS/disk · 5970.00 IOPS load · 1000 GB usable
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Error] Load a dataset on the Data tab or use the Dashboard sample first.
+[Data] test_120mb.csv · 1,157,056 rows · 125,829,210 bytes
+[Block-Level] Staging 1 file(s) in 10,000-row blocks outside the I/O timer.
+[Block-Level] Running RAID 0 across 6 disks with 116 blocks.
+[Verified] RAID 0 · 125,719,302 bytes · 0.353866 s · 655.62 IOPS
+[Block-Level] Running RAID 1 across 6 disks with 116 blocks.
+[Verified] RAID 1 · 125,719,302 bytes · 0.662478 s · 525.30 IOPS
+[Block-Level] Running RAID 5 across 6 disks with 116 blocks.
+[Verified] RAID 5 · 125,719,302 bytes · 0.490053 s · 532.60 IOPS
+[Block-Level] Running RAID 6 across 6 disks with 116 blocks.
+[Verified] RAID 6 · 125,719,302 bytes · 0.497325 s · 583.12 IOPS
+[Block-Level] Running RAID 10 across 6 disks with 116 blocks.
+[Verified] RAID 10 · 125,719,302 bytes · 0.662167 s · 525.55 IOPS
+[Export] Saved raid_performance.csv for this run.
